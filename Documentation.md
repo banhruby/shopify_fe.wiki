@@ -7,6 +7,7 @@ Một số lệnh ví dụ:
 khởi động app trên local `shopify app serve`
 # Ngrok
 Ngrok là 1 tool giúp access vào localhost từ bên ngoài internet. Trong app này thì shopify store cần tương tác với shopify app trên local
+
 [Ngrok](https://dashboard.ngrok.com/get-started/setup)
 
 # Shopify App Bridge
